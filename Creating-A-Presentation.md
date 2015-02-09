@@ -3,7 +3,7 @@ The actor creates a presentation made up of small descriptions and timers on the
 
 **Actors:**  
 Primary:  
-_The App User_  
+_The Mobile Phone_  
 
 **Basic Flow:**  
 The Actor request to make a new presentation by pressing the new button. The app navigates to the new presentation screen and prompts the user to fill in the 'title' of the presentation. The Actor adds an alert by pressing the the 'new alert button' prompting the app to navigate to the new alert step screen. The 'new alert' screen displays a textfield(limited to 20 characters) for a clue and a timer textfield to enter an alert time. The Actor can do this as many times as requested. When the Actor is done the 'Complete' button is pressed, saving the presentation to database.   
