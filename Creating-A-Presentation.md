@@ -1,19 +1,15 @@
 **Description:**  
-The actor request to know the difference between the current temperature where he is now, against the current temperature where he was yesterday
+The actor creates a presentation made up of small descriptions and timers on the phone to be run on their watch.
 
 **Actors:**  
 Primary:  
 _The application owner_  
 
-
 **Basic Flow:**  
-The Actor opens the app prompting a request for the temperature for the actors current location. Once received, the system compares that temperature to the temperature where the actor was 24 hours ago. The difference is displayed to the actor in either Fahrenheit or Celsius.  The Actor's current city is also shown.  
+The Actor request to make a new presentation by pressing the new button. The app navigates to the new presentation screen and prompts the user to fill in the 'title' of the presentation. The Actor adds an alert by pressing the the 'new alert button' prompting the app to navigate to the new alert step screen. The 'new alert' screen displays a textfield(limited to 20 characters) for a clue and a timer textfield to enter an alert time. The Actor can do this as many times as requested. When the Actor is done the 'Complete' button is pressed, saving the presentation to database.   
 
 **Alternate Flows:**  
-1. The same request was made less than an hour ago  
-2. There is no weather information from yesterday  
-3. Web Service Error
+1. The Actor cancels creating the Presentation before Completing but does not want to save it as a draft.
+2. The Actor leaves creating the Presentation before Completing because of unannounced interruption, the presentation should be saved in the database as a draft.  
 
 **Exception Flows:**  
-1. There is no internet  
-2. The location cannot be determined  
