@@ -1,30 +1,19 @@
-###Actors  
-**Primary:** The application  
-
-###Use Cases  
-[Request Difference](https://github.com/hatebyte/android-ystrdy/wiki/Request-Difference)  
+**Description:**  
 The actor request to know the difference between the current temperature where he is now, against the current temperature where he was yesterday
 
-[Record Weather](https://github.com/hatebyte/android-ystrdy/wiki/Record-Weather)  
-The actor saves the current location's temperature hourly.
-
-![](http://i.imgur.com/7l74MNU.jpg?1)  
-
-
-### Domain Object Model  
-Request Difference  
-![](http://i.imgur.com/IppuQt6.jpg?1)  
-
-Record Weather  
-![](http://i.imgur.com/txt9z7X.jpg?1)  
+**Actors:**  
+Primary:  
+_The application owner_  
 
 
-### Interface Descriptions  
-![](http://i.imgur.com/tghPOp7.jpg?1)  
+**Basic Flow:**  
+The Actor opens the app prompting a request for the temperature for the actors current location. Once received, the system compares that temperature to the temperature where the actor was 24 hours ago. The difference is displayed to the actor in either Fahrenheit or Celsius.  The Actor's current city is also shown.  
 
+**Alternate Flows:**  
+1. The same request was made less than an hour ago  
+2. There is no weather information from yesterday  
+3. Web Service Error
 
-
-
-
-
-
+**Exception Flows:**  
+1. There is no internet  
+2. The location cannot be determined  
