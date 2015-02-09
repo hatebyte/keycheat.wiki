@@ -1,6 +1,6 @@
 ###Actors  
-**Primary:** The application  
-***Secondary:*** The user
+**Primary:** The mobile phone  
+***Secondary:*** The watch
 
 ###Use Cases  
 [Creating A Presentation](https://github.com/hatebyte/cheetsheet/wiki/Creating-A-Presentation)  
