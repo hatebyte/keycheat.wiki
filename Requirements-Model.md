@@ -1,13 +1,14 @@
 ###Actors  
 **Primary:** The application  
+***Secondary:*** The user
 
 ###Use Cases  
-[Request Difference](https://github.com/hatebyte/android-ystrdy/wiki/Request-Difference)  
-The actor request to know the difference between the current temperature where he is now, against the current temperature where he was yesterday
+[Creating A Presentation](https://github.com/hatebyte/android-ystrdy/wiki/Create-Presentation-Hints)  
+[Creating A Presentation Hint](https://github.com/hatebyte/android-ystrdy/wiki/Create-Presentation-Hints)  
+[Editing A Presentation Hint](https://github.com/hatebyte/android-ystrdy/wiki/Editing-Presentation-Hints)  
+[Performing Presentation](https://github.com/hatebyte/android-ystrdy/wiki/Create-Presentation-Hints)  
 
-[Record Weather](https://github.com/hatebyte/android-ystrdy/wiki/Record-Weather)  
-The actor saves the current location's temperature hourly.
-
+<!------
 ![](http://i.imgur.com/7l74MNU.jpg?1)  
 
 
@@ -24,7 +25,7 @@ Record Weather
 
 
 
-
+----->
 
 
 
