@@ -3,10 +3,9 @@
 ***Secondary:*** The user
 
 ###Use Cases  
-[Creating A Presentation](https://github.com/hatebyte/android-ystrdy/wiki/Create-Presentation-Hints)  
-[Creating A Presentation Hint](https://github.com/hatebyte/android-ystrdy/wiki/Create-Presentation-Hints)  
-[Editing A Presentation Hint](https://github.com/hatebyte/android-ystrdy/wiki/Editing-Presentation-Hints)  
-[Performing Presentation](https://github.com/hatebyte/android-ystrdy/wiki/Create-Presentation-Hints)  
+[Creating A Presentation](https://github.com/hatebyte/cheetsheet/wiki/Creating-A-Presentation)  
+[Editing A Presentation](https://github.com/hatebyte/android-ystrdy/wiki/Editing-A-Presentation)  
+[Performing A Presentation](https://github.com/hatebyte/android-ystrdy/wiki/Performing-A-Presentation)  
 
 <!------
 ![](http://i.imgur.com/7l74MNU.jpg?1)  
