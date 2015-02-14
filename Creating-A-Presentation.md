@@ -4,12 +4,13 @@ The actor creates a presentation made up of small descriptions and timers on the
 **Actors:**  
 Primary:  
 _The Mobile Phone_  
+Secondary:  
+_The Mobile Phone_  
 
 **Basic Flow:**  
-The Actor request to make a new presentation by pressing the new button. The app navigates to the new presentation screen and prompts the user to fill in the 'title' of the presentation. The Actor adds an alert by pressing the the 'new alert button' prompting the app to navigate to the new alert step screen. The 'new alert' screen displays a textfield(limited to 20 characters) for a clue and a timer textfield to enter an alert time. The Actor can do this as many times as requested. When the Actor is done the 'Complete' button is pressed, saving the presentation to database.   
+The 'Mobile Phone Actor' request to make a new presentation by pressing the new button. The app navigates to the title screen and prompts the user to fill in the 'title' of the presentation. The actor presses the next button and proceeds to the step screen. The user adds an step by filling out the textfield(limited to 20 characters) for a clue and entering an alert time, when both are finished the 'add another' & 'finished' button is enabled. The actor can do this as many times as required then press the 'finished' button.  When the user is done the 'finished' button is pressed, saving the presentation to 'Mobile Phone Actor' database and the 'Watch Actor' database. 
 
 **Alternate Flows:**  
-1. The Actor cancels creating the Presentation before Completing but does not want to save it as a draft.
-2. The Actor leaves creating the Presentation before Completing because of unannounced interruption, the presentation should be saved in the database as a draft.  
+1. The Actor leaves creating the Presentation before Completing because of unannounced interruption, the presentation should be saved in the database as a draft.  
 
 **Exception Flows:**  
