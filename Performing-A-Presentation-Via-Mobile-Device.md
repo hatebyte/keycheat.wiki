@@ -1,5 +1,5 @@
 **Description:**  
-The actor creates a presentation made up of small descriptions and timers on the phone to be run on their Mobile Phone.
+The actor starts the presentation guide on their mobile and tries to match dialog for time via a vibration.
 
 **Actors:**  
 Primary:  
