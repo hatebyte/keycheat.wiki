@@ -1,5 +1,5 @@
 **Description:**  
-The actor creates a presentation made up of small descriptions and timers on the phone to be run on their watch.
+The actor starts the presentation guide on their watch and tries to match dialog for time via a vibration.
 
 **Actors:**  
 Primary:  
