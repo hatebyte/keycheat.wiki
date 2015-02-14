@@ -3,9 +3,9 @@
 ***Secondary:*** The watch
 
 ###Use Cases  
-[Creating A Presentation](https://github.com/hatebyte/cheetsheet/wiki/Creating-A-Presentation)  
-[Editing A Presentation](https://github.com/hatebyte/android-ystrdy/wiki/Editing-A-Presentation)  
-[Performing A Presentation](https://github.com/hatebyte/android-ystrdy/wiki/Performing-A-Presentation)  
+[Creating A Presentation](https://github.com/hatebyte/keycheat/wiki/Creating-A-Presentation)  
+[Editing A Presentation](https://github.com/hatebyte/keycheat/wiki/Editing-A-Presentation)  
+[Performing A Presentation](https://github.com/hatebyte/keycheat/wiki/Performing-A-Presentation)  
 
 <!------
 ![](http://i.imgur.com/7l74MNU.jpg?1)  
