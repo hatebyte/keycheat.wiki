@@ -1,5 +1,5 @@
 **Description:**  
-The actor creates a presentation made up of small descriptions and timers on the phone to be run on their watch.
+The actor wishes to edit a presentation instead of playing it.
 
 **Actors:**  
 Primary:  
