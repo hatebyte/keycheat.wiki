@@ -9,9 +9,9 @@
 [Performing A Presentation via Watch](https://github.com/hatebyte/keycheat/wiki/Performing-A-Presentation-Via-Watch)  
 
 ![](http://i.imgur.com/9Xp0UdP.jpg?1)  
-
-<!------
-![](http://i.imgur.com/7l74MNU.jpg?1)  
+###Interface Descriptions
+Creating A Presentation Via Mobile Device  
+![](http://i.imgur.com/jxa2gtO.jpg?1)   
 
 
 ### Domain Object Model  
