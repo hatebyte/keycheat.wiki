@@ -14,15 +14,15 @@ Presentation
 
 ###Interface Objects  
 DatabaseGateway   
-EditCluePresenter   
 PresentationEditorPresenter   
+ClueEditorPresenter   
 PresentationPerformerPresenter   
 CountdownClockPresenter   
 
 ###Control Objects  
-Timer
-CountdownClock   
 PresentationPerformer   
 PresentationEditor   
 Navigator   
+Timer  
+CountdownClock   
 
