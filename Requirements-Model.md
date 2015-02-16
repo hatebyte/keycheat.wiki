@@ -4,8 +4,11 @@
 
 ###Use Cases  
 [Creating A Presentation Via Mobile Device](https://github.com/hatebyte/keycheat/wiki/Creating-A-Presentation-Via-Mobile-Device)  
+
 [Editing A Presentation Via Mobile Device](https://github.com/hatebyte/keycheat/wiki/Editing-A-Presentation-Via-Mobile-Device)  
+
 [Performing A Presentation via Mobile Device](https://github.com/hatebyte/keycheat/wiki/Performing-A-Presentation-Via-Mobile-Device)   
+
 [Performing A Presentation via Watch](https://github.com/hatebyte/keycheat/wiki/Performing-A-Presentation-Via-Watch)  
 
 ![](http://i.imgur.com/9Xp0UdP.jpg?1)  
