@@ -1,25 +1,28 @@
 ###Entity Objects  
-**Clue**   
+Clue  
+<!-- 
 • timeInt  
 • clueString   
 • clueNumber
-  
-**Presentation**  
+  --->
+Presentation  
+<!-- 
 • cluesArray  
 • isDraftBool  
 • totalTimeInt  
+  --->
 
 ###Interface Objects  
-**DatabaseGateway**   
-**EditCluePresenter**   
-**PresentationEditorPresenter**   
-**PresentationPerformerPresenter**   
-**CountdownClockPresenter**   
+DatabaseGateway   
+EditCluePresenter   
+PresentationEditorPresenter   
+PresentationPerformerPresenter   
+CountdownClockPresenter   
 
 ###Control Objects  
-**Timer**
-**CountdownClock**   
-**PresentationPerformer**   
-**PresentationEditor**   
-**Navigator**   
+Timer
+CountdownClock   
+PresentationPerformer   
+PresentationEditor   
+Navigator   
 
