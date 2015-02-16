@@ -1,9 +1,9 @@
 ###Entity Objects  
-Clue   
+**Clue**   
 • timeInt  
 • clueString   
   
-Presentation  
+**Presentation**  
 • cluesArray  
 • isDraftBool  
 • totalTimeInt  
