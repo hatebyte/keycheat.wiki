@@ -20,22 +20,7 @@
 ![](http://i.imgur.com/nMgF2ck.jpg?1)   
 
 ### Domain Object Model  
-
-<!---
-
-
-Request Difference  
-
-Record Weather  
-![](http://i.imgur.com/txt9z7X.jpg?1)  
-
-
-### Interface Descriptions  
-![](http://i.imgur.com/tghPOp7.jpg?1)  
-
-
-
------>
-
-
-
+[DOM-Create/Edit-MobileDevice](http://i.imgur.com/gyRtmTd.jpg?1)
+![](http://i.imgur.com/gyRtmTd.jpg?1)   
+[DOM-Perform-MobileDevice/Watch](http://i.imgur.com/H2DSLaO.jpg?1)
+![](http://i.imgur.com/H2DSLaO.jpg?1)   
