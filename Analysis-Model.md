@@ -26,7 +26,7 @@ Navigator
 Timer  
 CountdownClock   
 
-[![](http://i.imgur.com/PlJ48zI.jpg?1)](http://i.imgur.com/PlJ48zI.jpg?1)  
+[![](http://i.imgur.com/SQ1JYT9.jpg?1)](http://i.imgur.com/SQ1JYT9.jpg?1)  
 
 
 
