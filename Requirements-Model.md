@@ -27,6 +27,8 @@
 ### Domain Object Model  
 [Create/Edit-MobileDevice  
 ![](http://i.imgur.com/gyRtmTd.jpg?1)](http://i.imgur.com/gyRtmTd.jpg?1)  
+
 [Perform-MobileDevice/Watch  
 ![](http://i.imgur.com/H2DSLaO.jpg?1)](http://i.imgur.com/H2DSLaO.jpg?1)  
+
    
