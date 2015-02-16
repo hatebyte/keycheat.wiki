@@ -19,10 +19,11 @@
 [Performing A Presentation via Watch](http://i.imgur.com/nMgF2ck.jpg?1)
 ![](http://i.imgur.com/nMgF2ck.jpg?1)   
 
+### Domain Object Model  
+
 <!---
 
 
-### Domain Object Model  
 Request Difference  
 
 Record Weather  
