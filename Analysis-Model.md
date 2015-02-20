@@ -10,7 +10,7 @@
 [Interface Objects  
 ![](http://i.imgur.com/8TVJeBC.jpg?1)   ](http://i.imgur.com/8TVJeBC.jpg?1)  
 
-[Performing A Presentation](http://i.imgur.com/FX3hYYH.jpg?1)  
+[Performing A Presentation](http://i.imgur.com/alRviib.jpg?1)  
 
 Clue  
 Presentation  
