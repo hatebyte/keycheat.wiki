@@ -4,10 +4,10 @@
 
 [Creating A Presentation Via Mobile Device](http://i.imgur.com/6UyKYaI.jpg?1)  
 
-[Entities  
+[Entity Objects  
 ![](http://i.imgur.com/Of36HUk.jpg?1)   ](http://i.imgur.com/Of36HUk.jpg?1)  
 
-[Creating A Presentation Via Mobile Device  
+[Interface Objects  
 ![](http://i.imgur.com/8TVJeBC.jpg?1)   ](http://i.imgur.com/8TVJeBC.jpg?1)  
 
 [Creating A Presentation Via Mobile Device  
