@@ -1,5 +1,5 @@
 ###Entity Objects  
-[Creating A Presentation Via Mobile Device  
+[Control Objects  
 ![](http://i.imgur.com/WW9Ufx5.jpg?1)   ](http://i.imgur.com/WW9Ufx5.jpg?1)  
 
 [Creating A Presentation Via Mobile Device  
