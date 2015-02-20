@@ -1,4 +1,8 @@
 ###Entity Objects  
+[Creating A Presentation Via Mobile Device  
+![](http://i.imgur.com/WW9Ufx5.jpg?1)   ](http://i.imgur.com/WW9Ufx5.jpg?1)  
+
+
 Clue  
 Presentation  
 <!-- 
