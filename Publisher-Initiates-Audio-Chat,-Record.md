@@ -1,20 +1,16 @@
 **Description:**  
-The publisher manager initiates a chat session with a mobile device user, then begins to record audio and video.
+The actor creates a presentation made up of small descriptions and timers on the phone to be run on their watch.
 
 **Actors:**  
-Primary: _Mobile User_  
-Secondary: _Publisher Manager_  
+Primary:  
+_The Mobile Phone_  
+Secondary:  
+_The Watch_  
 
 **Basic Flow:**  
-When a chat session begins, a 2 way audio chat is created between the publisher's computer and the mobile device. Accompanying this chat, the mobile device streams video the publisher's computer. This form of chat is finished when the publisher clicks the record button. Then mobile user's device to stops receiving audio from the publisher but continues to stream audio and video to the publisher's computer. At same time the device begins  recording high resolution audio and video. Publisher clicks the stop button, prompting the mobile user's device cease streaming, and close the recorded file. 
+The start screen has a 'create new' button enabled. The 'Mobile Phone Actor' request to make a new presentation by pressing the new button. The app navigates to the title screen and prompts the 'Mobile Phone Actor' to fill in the 'title' of the presentation, when the title is valid the 'next' button is enabled. The 'Mobile Phone Actor' presses the next button and proceeds to the clue edit screen. The 'Mobile Phone Actor' adds an step by filling out the textfield(limited to 20 characters) for a clue and entering an alert time, when both are finished the 'add another' & 'finished' button is enabled. The 'Mobile Phone Actor' can do this as many times as required then press the 'finished' button.  When the 'Mobile Phone Actor' is done the 'finished' button is pressed, saving the presentation to 'Mobile Phone Actors' database and the 'Watch Actors' database. 
 
 **Alternate Flows:**  
-1. The mobile user exits the chat  
-2. The publisher exits the chat  
-3. The mobile user exits the recording  
-4. The publisher prompts reentry into chat from recording  
+1. The Actor leaves creating the Presentation before Completing because of unannounced interruption, the presentation should be saved in the database as a draft.  
 
 **Exception Flows:**  
-1. The audio chat is closed because of network connection from Audio Connection  
-2. The audio chat is closed because of network connection from Video Connection  
-3. The recording is closed because of network connection from Video Connection  
